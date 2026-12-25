@@ -1,6 +1,6 @@
 # README
 
-Technical Manager with expertise in Security Operations, Security Architecture, Secure-by-Design, Cloud Security, and AI Security. I lead high-performing teams that deliver secure, resilient, and innovative cybersecurity & network security solutions for enterprise customers. 
+Security Architect with expertise in Security Operations, Security Architecture, Secure-by-Design, Cloud Security, and AI Security. I lead high-performing teams that deliver secure, resilient, and innovative cybersecurity & network security solutions for enterprise customers. 
 
 With over 12+ years of experience in network security, cyber security, cloud security, and security architecture, I specialize in designing and deploying enterprise security solutions based on Zero Trust and Secure-by-Design principles. My focus is on building integrated security ecosystems that connect people, processes, and technologies to strengthen organizational security posture. 
 
